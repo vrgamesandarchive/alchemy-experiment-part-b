@@ -1,0 +1,44 @@
+# Build outputs and local files
+.gradle/
+.kotlin/
+build/
+**/build/
+local.properties
+.cxx/
+.externalNativeBuild/
+*.iml
+.idea/
+.DS_Store
+
+# Prebuilt core libraries (see README)
+apps/multiplatform/common/src/commonMain/cpp/android/libs/
+apps/multiplatform/common/src/commonMain/cpp/desktop/libs/
+
+# Signing material: never commit
+*.jks
+*.keystore
+
+# Haskell / other upstream build output
+dist/
+dist-*/
+*.hi
+*.o
+.stack-work/
+
+# Other build output, caches and IDE files
+out/
+**/out/
+.cache/
+**/.cache/
+*.ipr
+*.iws
+.vscode/
+local.properties.*
+!local.properties.example
+*.idsig
+*.apk
+*.aab
+
+# Local archives
+*.tar
+before-simplex-redact.tar
